@@ -61,6 +61,9 @@ console.log(i)
 
 let globalVar = "I'm global!";
  
-function scopeExample(here) {
+function test() {
     let localVar = "I'm local!";
+    console.log(localVar);
 }
+console.log(globalVar);
+
